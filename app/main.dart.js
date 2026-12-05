@@ -115610,7 +115610,7 @@ return A.f(o.c.ox(),$async$Jb)
 case 6:m=i.u(b)
 l=o.at
 if(l==null)l="nenhum ainda"
-o.x="Build local\n"+m+"\n\xdaltimo agendamento do app: "+l
+o.x="Build 88\n"+m+"\n\xdaltimo agendamento do app: "+l
 q=1
 s=5
 break
@@ -117205,7 +117205,7 @@ case 1:return A.p(q,r)}})
 return A.q($async$uK,r)},
 DO(){var s=0,r=A.r(t.H),q=1,p=[],o,n,m
 var $async$DO=A.t(function(a,b){if(a===1){p.push(b)
-s=q}for(;;)switch(s){case 0:n=A.im(2,"Oi! Feedback do Forja (build local): ",B.ab,!1)
+s=q}for(;;)switch(s){case 0:n=A.im(2,"Oi! Feedback do Forja (build 88): ",B.ab,!1)
 q=3
 s=6
 return A.f(A.b0W(A.hL("https://wa.me/5527992873261?text="+A.u(n),0,null),B.vm),$async$DO)
@@ -117369,7 +117369,7 @@ l.push(s.L6("Apagar fichas e dietas",B.tF,new A.ahk(s,a)))
 l.push(B.as)
 l.push(A.b2(B.ac,new A.a2(B.uc,A.j("Enviar feedback ou relatar um problema",o,o,o,o,A.l(o,o,m,o,o,o,o,o,o,o,o,13,o,o,o,o,o,!0,o,o,o,o,o,o,o,o),B.bS,o,o),o),B.n,!1,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,s.gaoa(),o,o,o,o,o,o))
 l.push(B.P)
-l.push(A.d1(A.j("Forja \xb7 build local",o,o,o,o,A.l(o,o,i,o,o,o,o,o,o,o,o,12,o,o,o,o,o,!0,o,o,o,o,o,o,o,o),o,o,o),o,o))
+l.push(A.d1(A.j("Forja \xb7 build 88",o,o,o,o,A.l(o,o,i,o,o,o,o,o,o,o,o,12,o,o,o,o,o,!0,o,o,o,o,o,o,o,o),o,o,o),o,o))
 l.push(B.ax)
 return A.ej(l,B.bX,o,B.H,!1)},
 $S:134}
